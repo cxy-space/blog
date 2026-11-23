@@ -1081,7 +1081,7 @@ inject:
     - <link rel="stylesheet" href="/css/custom.css">
   bottom:
     - <script src="/js/sakura.js"></script>
-    - <script src="/live2d/live2d.js"></script>
+    # - <script src="/live2d/live2d.js"></script>
 
 # CDN Settings
 # Don't modify the following settings unless you know how they work
